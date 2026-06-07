@@ -1,0 +1,31 @@
+{
+  "name": "blocksecure",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "deploy:vercel": "npm run build && npx vercel --prod dist",
+    "deploy:netlify": "npm run build && npx netlify deploy --prod --dir=dist",
+    "server": "node server/index.js",
+    "android": "npx cap add android && npx cap sync && npx cap open android"
+  },
+  "dependencies": {
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "idb-keyval": "^6.2.1",
+    "zustand": "^4.5.2",
+    "react-router-dom": "^6.23.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "vite": "^5.2.11",
+    "vite-plugin-pwa": "^0.20.0",
+    "vitest": "^1.6.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0"
+  }
+}
